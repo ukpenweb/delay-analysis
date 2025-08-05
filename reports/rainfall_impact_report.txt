@@ -1,0 +1,13 @@
+Rainfall Impact on Urban Traffic Delay
+=====================================
+
+Mean Delay (min/km): 21.77
+
+Correlation Matrix:
+                    Rainfall_mm_hr  Traffic_Speed_kmph  Delay_min_per_km
+Rainfall_mm_hr            1.000000           -0.953662          0.953652
+Traffic_Speed_kmph       -0.953662            1.000000         -1.000000
+Delay_min_per_km          0.953652           -1.000000          1.000000
+
+Conclusion:
+As rainfall increases, traffic speed tends to reduce, causing increased delays.
